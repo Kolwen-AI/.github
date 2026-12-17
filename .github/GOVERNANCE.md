@@ -4,11 +4,11 @@ The maintainers decide. They hold the final word on what is merged, released and
 
 ## How a change is accepted
 
-Each repository's `CONTRIBUTING.md` or README names its own gates, and its active rulesets are listed at `github.com/Kolwen-AI/<repository>/rules`. At the organization level, a ruleset blocks deleting or transferring any repository. A change is accepted by a maintainer's review, after the repository's own gates pass. Dependabot's patch and minor updates merge on green checks without a review; a major update waits for a maintainer.
+Each repository's `CONTRIBUTING.md` or README names its own gates, and its active rulesets are listed at `github.com/Kolwen-AI/<repository>/rules`. At the organization level, a ruleset blocks deleting or transferring any repository. A change from inside the project is accepted once the repository's own gates pass and a review leaves no finding open; an AI agent may do both that review and the merge. A contribution from outside the project goes through the same gates and review, and only a maintainer decides whether to accept it. Dependabot's patch and minor updates merge on green checks without a review; a major update waits for a maintainer.
 
 ## Who writes the changes
 
-AI agents author much of the code, tests and documentation. They work under the maintainers' review; the `Co-Authored-By` trailer on a commit records which model wrote it. An agent never widens its own permissions, installs an integration or changes a repository setting; those are the maintainers' decisions.
+AI agents author much of the code, tests and documentation. They work under the maintainers' rules and direction; the `Co-Authored-By` trailer on a commit records which model wrote it. An agent never widens its own permissions, installs an integration or changes a repository setting; those are the maintainers' decisions.
 
 ## Where to report
 
