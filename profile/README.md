@@ -1,6 +1,6 @@
 # Kolwen
 
-A verifiable AI assistant—every answer will ship with its sources and a confidence level.
+Kolwen—verifiable AI, made in Thailand.
 
 - Website and contact: [kolwen.com](https://kolwen.com)
 - Code: [Kolwen-AI/Kolwen](https://github.com/Kolwen-AI/Kolwen)
